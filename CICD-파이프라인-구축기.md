@@ -14,7 +14,7 @@
 > ![env](https://user-images.githubusercontent.com/25236852/223942220-26c5d79d-c0a8-4c74-a1cd-8f18239c4f5e.PNG)
 
 ## ✔️ step3. workFlow 설정
-> 기본 튜토리얼은 작성해둔 [가이드] 참조(./githubAction_tutorial/CI%20CD(Github%20Action).md)  
+> 기본 튜토리얼은 작성해둔 [가이드](https://chartreuse-guava-e87.notion.site/CI-CD-7be77460ef95422990971361aa64521e) 참조  
 > CI와 CD의 스크립트를 나눠서 PR은 CI, PUSH는 CD 스크립트가 트리거될 수 있도록 구성.  
 > SCP로 파일 복사 후 디플로이 하는 방식 채용 -> 현재 dev만 적용, 추후 prod 분기처리.  
 > SCP, SSH action은 마켓플레이스의 appleboy 사용🙏  
