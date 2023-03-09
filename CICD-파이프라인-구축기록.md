@@ -1,4 +1,4 @@
-# 🔨 CICD 빌드 파이프라인
+# 🔨 Github Action CICD 빌드 파이프라인
 
 ## ✔️ step1. 서버에 Github action runner 설치
 - 깃헙에서 서버를 조작할 수 있도록 함.  
